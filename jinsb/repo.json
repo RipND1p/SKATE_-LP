@@ -5,12 +5,12 @@
   {
    "id": "com.mumu.animspeed",
    "name": "AnimSpeed 动画加速",
-   "version": "1.0",
+   "version": "1.1",
    "author": "MUMU",
    "description": "Speed up SpringBoard animations. 1.0 = normal.",
    "section": "SpringBoard",
-   "file": "packages/com.mumu.animspeed-1.0.json",
-   "sha256": "fa9c02259da8ceed84923f307d082ef7f43ff790e792c81f77b95444d22c6bc0"
+   "file": "packages/com.mumu.animspeed-1.1.json",
+   "sha256": "63236b5ab65bcc4afb39cfb4dbc3aec898f3406d44774ebd354ce9990f612be2"
   }
  ]
 }
