@@ -3421,12 +3421,12 @@
   {
    "id": "com.mingzi.jinsb.lime-disable",
    "name": "真灵动岛",
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": "mingzi88066",
    "description": "作者：mingzi88066 — 把系统状态胶囊从灵动岛上隐藏：录屏、定位、热点、蓝牙、面容、麦克风、充电、AirPods。移植自 ZhenLingDongDao 的 LimeDisableEvents（通知上岛部分需要运行时新建类与手势回调，超出 jinsb 能力，未包含）。",
    "section": "状态栏",
-   "file": "packages/com.mingzi.jinsb.lime-disable-1.0.2.json",
-   "sha256": "fc76a80db314c4bc7f6b157d4830f2d59e5ec2c7535c2bcad31df6e801ae52d2"
+   "file": "packages/com.mingzi.jinsb.lime-disable-1.0.3.json",
+   "sha256": "8eece661602bf6220b357a12dd9270e451bd91f854d2b60ccd6f0d7ada342334"
   },
   {
    "id": "com.mingzi.jinsb.nosplash.gdmobile",
