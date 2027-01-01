@@ -4349,6 +4349,146 @@
    "section": "小白条",
    "file": "packages/com.yv5b0.minibar-1.0.2.json",
    "sha256": "8cb76755fd7664f5cd5247729181016e715b40f3e9cc26569024caf1e872d37b"
+  },
+  {
+   "id": "vn.thinh.ngayamduong",
+   "name": "状态栏农历",
+   "version": "1.2.3",
+   "author": "Thinh Dao, YV5B0",
+   "description": "状态栏农历，显示在时钟下方。\n\n- 格式如 CN, 9/11 - 20/9，共 5 种样式可选\n- 可调时间大小、日期大小和位置\n- 使用系统字体\n- 离线计算，支持闰月\n\n冲突：2nd、2nd Clock Fix（启用前先关闭）\n基于 YV5B0 的 Heure et Date FR（GPLv3）\n\n1.2.2 更新（2027/1/1）\n- 修复在应用内 DuoBar 电量百分比、Wi-Fi 和信号消失的问题",
+   "section": "状态栏",
+   "file": "packages/vn.thinh.ngayamduong-1.2.3.json",
+   "sha256": "386ed13e91c61372bc36016d73c6a669ba20e494d35cc37d170d8781b58a465c"
+  },
+  {
+   "id": "io.github.elixss.duoleft",
+   "name": "Duo 左手模式",
+   "version": "1.4",
+   "author": "elixss",
+   "description": "合上状态的 iPhone Duo 左手模式：Dock、时钟、状态图标、灵动岛和应用控件移到左侧。双击侧边边缘切换。展开状态不改变。",
+   "section": "iPhone Duo",
+   "file": "packages/io.github.elixss.duoleft-1.4.json",
+   "sha256": "67c357112912ab820b95f65c7338060c71fa1f4d847189073764fe258390a5da"
+  },
+  {
+   "id": "vn.thinh.huyhieumau",
+   "name": "彩色角标",
+   "version": "1.1.1",
+   "author": "Thinh Dao, YV5B0, Jond_ie",
+   "description": "按每个应用的颜色显示通知角标。\n\n- 保留数字，只改背景色\n- 内置 300 多个应用的颜色，其余从图标取色\n- 可为部分应用手动输入 hex 色码\n- 文件夹按内部应用颜色显示\n\n冲突：dotto+ 和其他角标插件（启用前先关闭）\n基于 YV5B0 的 Badges Couleur FR、Jond_ie 的 dotto+（GPLv3）\n\n1.1 更新（2027/1/1）\n- 每个应用都有颜色，陌生应用从图标取色",
+   "section": "主屏幕",
+   "file": "packages/vn.thinh.huyhieumau-1.1.1.json",
+   "sha256": "2b503cd8e79141ca8224ceedab66c745de3494056650e6eb8faf96c9e0b4a57b"
+  },
+  {
+   "id": "vn.solo.home.cards",
+   "name": "Solo 主屏幕卡片",
+   "version": "0.3.10",
+   "author": "Solo Việt • Bản cộng đồng",
+   "description": "优先 iOS 动画，切换应用时延迟网格对齐。保留竖排 Dock 和 DuoBar。",
+   "section": "主屏幕",
+   "file": "packages/vn.solo.home.cards-0.3.10.json",
+   "sha256": "e2658fcfafa37b2bd80cb654b7bee721ea5d33e0d32388f83edf4d12d0b64681"
+  },
+  {
+   "id": "local.flexclock",
+   "name": "图片锁屏时钟",
+   "version": "0.3",
+   "author": "Lumid, after tr3tol",
+   "description": "图片拼成的锁屏时钟：动漫、像素、CRT 和樱花数字，可动画或静态，可调大小、间距和色调。适用于 iOS 27。移植自 FlexClock（GPL-3.0）。",
+   "section": "锁屏",
+   "file": "packages/local.flexclock-0.3.json",
+   "sha256": "6fc9f6f2c270c892a3c4116e51d8528f3a2c24505ff8998e8d83b2df133014d5"
+  },
+  {
+   "id": "local.lineageqs",
+   "name": "安卓快捷设置",
+   "version": "0.3",
+   "author": "Lumid, after makr (MakrSas)",
+   "description": "用安卓风格快捷设置替代控制中心：状态栏、亮度、磁贴和磁贴编辑器。适用于 iOS 27。移植自 LineageQS（Apache License 2.0）。",
+   "section": "控制中心",
+   "file": "packages/local.lineageqs-0.3.json",
+   "sha256": "1c2d42a2e725f98780773aaac882a7063585a62c953e168a6c2b56682443784d"
+  },
+  {
+   "id": "local.snowrain",
+   "name": "雪与雨",
+   "version": "0.2",
+   "author": "Lumid",
+   "description": "锁屏和主屏幕飘雪、降雨或两者都有，在时钟和图标后方。可调数量、速度、大小和风力。适用于 iOS 27。",
+   "section": "趣味",
+   "file": "packages/local.snowrain-0.2.json",
+   "sha256": "6d49a7ea8e6694d5494f4a03e6dabc588ab1327822b88ade00525e0b604be8cf"
+  },
+  {
+   "id": "vn.thinh.0xclip",
+   "name": "剪贴板历史",
+   "version": "1.2",
+   "author": "Thinh Dao",
+   "description": "iOS 27 剪贴板历史。\n\n- 保存文字、链接、图片，按类型筛选\n- 置顶、收藏、逐条删除或全部删除\n- 长按查看全文、编辑，或以 PiP 悬浮在其他应用上方\n- 从键盘上滑打开，点按粘贴，点外面关闭\n- 自动回答「允许粘贴」弹窗\n\n要求：jinsb 2.4.0+\n\n1.2 更新（2027/1/1）\n- 新增英文，默认跟随系统语言\n- 点面板外关闭\n- PiP：长按一条，点 PiP 让内容悬浮在其他应用上方，可拖动，共 3 种大小",
+   "section": "系统",
+   "file": "packages/vn.thinh.0xclip-1.2.json",
+   "sha256": "fadb919ccdf2e42f45b05cc346e1b30ec8d665e49b94e989dc3e53806318cf1c"
+  },
+  {
+   "id": "local.glassisland",
+   "name": "玻璃灵动岛",
+   "version": "0.8",
+   "author": "Lumid",
+   "description": "灵动岛变成透明液态玻璃，小尺寸和展开状态都生效。基于 khanhduytran0 的 LiquidGlassDynamicIsland（MIT）。适用于 iOS 27。",
+   "section": "主屏幕",
+   "file": "packages/local.glassisland-0.8.json",
+   "sha256": "96796a3a6a3d08bade60ea340164736f0019e6f7c65d78ac2dfd02b40c288b2f"
+  },
+  {
+   "id": "local.gravity",
+   "name": "重力图标",
+   "version": "0.2",
+   "author": "Lumid",
+   "description": "在主屏幕摇晃手机，图标掉落、弹跳并跟随倾斜。再摇一次飞回原位。适用于 iOS 27。",
+   "section": "主屏幕",
+   "file": "packages/local.gravity-0.2.json",
+   "sha256": "448a2315eed8212d81d7bcb9aaf9c507bd7fe27259d092e8303d9bb951bd70a4"
+  },
+  {
+   "id": "local.iconshapes",
+   "name": "图标形状",
+   "version": "0.3",
+   "author": "Lumid",
+   "description": "应用图标变成圆形、爱心、星形等，每页、Dock 和 App 资源库都生效，应用打开关闭时也生效。适用于 iOS 27。",
+   "section": "主屏幕",
+   "file": "packages/local.iconshapes-0.3.json",
+   "sha256": "2972c3bfd4e53df7e2e6e0afedf98ef43d18aeec2e7909de3478888712e9b09a"
+  },
+  {
+   "id": "local.ipaddock",
+   "name": "iPad Dock",
+   "version": "0.3",
+   "author": "Lumid",
+   "description": "SpringBoard 自带的悬浮 iPad Dock，带最近使用应用和 App 资源库。需要 jinsb 2.0 或更新。适用于 iOS 27。",
+   "section": "主屏幕",
+   "file": "packages/local.ipaddock-0.3.json",
+   "sha256": "e522e47656e87a4871e543b25a477e95329d409230a14c0c9e6594fe403b6fe7"
+  },
+  {
+   "id": "local.islandglow",
+   "name": "灵动岛光晕",
+   "version": "0.2",
+   "author": "Lumid",
+   "description": "灵动岛显示内容时周围有彩色光晕。适用于 iOS 27。",
+   "section": "主屏幕",
+   "file": "packages/local.islandglow-0.2.json",
+   "sha256": "74140a75b9b4fd26fc8bb79dc1d86464f52eef5a99e3bb5e3be73ed7d73ee98b"
+  },
+  {
+   "id": "local.statuscolors",
+   "name": "状态栏颜色",
+   "version": "0.1",
+   "author": "Lumid",
+   "description": "状态栏的时钟、信号、移动网络、Wi-Fi、电量、专注模式和静音图标可各自任意配色。适用于 iOS 27。",
+   "section": "状态栏",
+   "file": "packages/local.statuscolors-0.1.json",
+   "sha256": "942f4c40b0456043b9677a63ee0bf5d3f207ff06755717b3c96bb3132766e501"
   }
  ]
 }
