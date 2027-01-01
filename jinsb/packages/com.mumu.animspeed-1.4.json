@@ -1,0 +1,24 @@
+{
+ "id": "com.mumu.animspeed",
+ "name": "AnimSpeed 动画加速",
+ "version": "1.4",
+ "author": "MUMU",
+ "description": "Speed up SpringBoard animations. 1.0 = normal.",
+ "section": "SpringBoard",
+ "prefs": [
+  {
+   "key": "speed",
+   "title": "速度倍数",
+   "kind": "slider",
+   "default": 1.7,
+   "min": 1,
+   "max": 3,
+   "step": 0.1
+  },
+  {
+   "kind": "note",
+   "title": "改完立即生效；关掉插件恢复正常速度。Respring 后需重新 Inject。"
+  }
+ ],
+ "script": "let enabled = true;\nfunction speed() { return enabled ? Number(pref(\"speed\") || 1.7) : 1; }\nfor (const name of [\"BSAnimationSettings\", \"SBAnimationSettings\"]) {\n  try {\n    hook(name, \"response\", (self, orig) => {\n      const v = orig();\n      return v / speed();\n    });\n    log(\"AnimSpeed hooked\", name);\n  } catch (e) { log(\"AnimSpeed hook fail\", name, String(e)); }\n}\nonSwitch(on => { enabled = on; });\nlog(\"AnimSpeed getter hook ready, speed\", speed());\n"
+}
