@@ -1,6 +1,6 @@
 {
  "name": "John Herry 中文源",
- "description": "John Herry 插件源中文翻译版，共 409 个插件",
+ "description": "John Herry 等 14 个插件源中文翻译合并版，共 422 个插件",
  "packages": [
   {
    "id": "com.lober26.clockfix",
@@ -4219,6 +4219,136 @@
    "app": "youdao.trans",
    "file": "packages/com.mingzi.jinsb.youdao-1.0.json",
    "sha256": "0a759bdb5f219914a4119fd04ab5abc3eb73d28c2c04d1253a5faa235970920a"
+  },
+  {
+   "id": "com.johndie.appdata",
+   "name": "应用数据 AppData",
+   "version": "1.1.1",
+   "author": "Jond_ie",
+   "description": "长按或上滑应用图标查看版本、文件夹和包名 ID，还能改角标、清缓存或跳转到它的设置。灵感来自 Fouad Raheb 的 AppData。",
+   "section": "主屏幕",
+   "file": "packages/com.johndie.appdata-1.1.1.json",
+   "sha256": "f1f2b76a105f4f8730c2e28b95131c51591189353f6c3148065a5a9a69ba6b7d"
+  },
+  {
+   "id": "com.johndie.nodockbackground",
+   "name": "去除 Dock 背景",
+   "version": "1.0.0",
+   "author": "Jond_ie",
+   "description": "Dock 图标去掉后面的玻璃背景。可与 Floating Dock 一起用。",
+   "section": "主屏幕",
+   "file": "packages/com.johndie.nodockbackground-1.0.0.json",
+   "sha256": "c065959ac375dc5443fa7807b08fc4ec8f4a48b85ab07ad19e8836e8040e8f9d"
+  },
+  {
+   "id": "com.nexium.bannerdrop",
+   "name": "横幅掉落动画",
+   "version": "1.0.0",
+   "author": "nexium",
+   "description": "通知横幅从上方掉落，带轻微弹跳、倾斜和淡入，再落到正常位置。",
+   "section": "通知",
+   "file": "packages/com.nexium.bannerdrop-1.0.0.json",
+   "sha256": "637b3e5c805d00ca298056e1ac7d30564e619a3f9015c6e932f6eca1afba2711"
+  },
+  {
+   "id": "com.nexium.cchud",
+   "name": "控制中心 HUD",
+   "version": "1.3.0",
+   "author": "nexium",
+   "description": "在控制中心加两个可移动按钮：闪光 HUD 按钮和注销（Respring）按钮。声音和图片在 HUD 内的设置面板里选，支持音视频声音、图片、模糊、旋转、颜色和自动隐藏。",
+   "section": "控制中心",
+   "file": "packages/com.nexium.cchud-1.3.0.json",
+   "sha256": "1b1df1351ee2c90cecc7ad27ba1752aeb34500187e3c7f550dc98b8b02b56e4b"
+  },
+  {
+   "id": "com.nexium.homebar",
+   "name": "彩色小白条",
+   "version": "1.1.1",
+   "author": "nexium",
+   "description": "常驻显示的自定义颜色小白条（Home 指示条）。用透明高层级 SpringBoard 窗口在屏幕底部画圆角条，盖在应用上方，不会淡出消失。",
+   "section": "主屏幕",
+   "file": "packages/com.nexium.homebar-1.1.1.json",
+   "sha256": "7366bf4c711aaa71065441900665f987a262fe2cdbe4dfdb3e0ba43265ad5c9f"
+  },
+  {
+   "id": "com.nexium.notifypop",
+   "name": "通知弹出动画",
+   "version": "1.0.0",
+   "author": "nexium",
+   "description": "通知列表以快速缩放和旋转弹入显示，通知中心和锁屏都有效。",
+   "section": "通知",
+   "file": "packages/com.nexium.notifypop-1.0.0.json",
+   "sha256": "75959336d16c7c90bb2b53a34767ff77ac5659636d966279d0ca70f4579503c6"
+  },
+  {
+   "id": "com.nexium.suckclose",
+   "name": "吸入关闭动画",
+   "version": "1.0.3",
+   "author": "nexium",
+   "description": "只改应用切换器的关闭动画：卡片上滑关闭时旋转、倾斜并被吸到一侧，而不是直直飞上去。打开应用不受影响。",
+   "section": "应用切换器",
+   "file": "packages/com.nexium.suckclose-1.0.3.json",
+   "sha256": "6ad222c241418de7cb589f3a33adf9d3eedd751960cb32a7a5c6ed68a9660077"
+  },
+  {
+   "id": "com.nexium.switcherpop",
+   "name": "切换器弹出动画",
+   "version": "1.0.2",
+   "author": "nexium",
+   "description": "应用切换器卡片以弹性缩放和轻微旋转弹出，切换器出现或新增卡片时都有效。",
+   "section": "应用切换器",
+   "file": "packages/com.nexium.switcherpop-1.0.2.json",
+   "sha256": "d3725a15de9d087a03f4feded60a7534ce9853f9a02428cd1ef2b376fe6fd4fe"
+  },
+  {
+   "id": "com.jxyytf.volumebar",
+   "name": "彩色音量条",
+   "version": "1.0",
+   "author": "jxyytf",
+   "description": "自定义 iOS 音量条的颜色、形状和左右位置，拖动调节照常可用。",
+   "section": "系统",
+   "file": "packages/com.jxyytf.volumebar-1.0.json",
+   "sha256": "ab123dc286571acec15a784aef52cda5a8a636c51b590d3f344cf6558cf37a2d"
+  },
+  {
+   "id": "com.yv5b0.bonneannee",
+   "name": "2027 新年快乐 🎆",
+   "version": "1.0",
+   "author": "YV5B0",
+   "description": "感谢使用我的插件！装上我来一场五彩纸屑雨。",
+   "section": "🎉 新年快乐 2027 🎉",
+   "file": "packages/com.yv5b0.bonneannee-1.0.json",
+   "sha256": "c721dfa8678c7c44df1af700d04d3c9133186464759a2809bbdea9295ecfdf4b"
+  },
+  {
+   "id": "com.yv5b0.dockbounce",
+   "name": "Dock 跳动提醒",
+   "version": "1.2",
+   "author": "YV5B0",
+   "description": "Dock 里的应用收到通知就跳动，直到你打开它。",
+   "section": "Dock",
+   "file": "packages/com.yv5b0.dockbounce-1.2.json",
+   "sha256": "37da1c0a8b2fd0a2262b53218a709cbed224b638e1fac717af9193d4bc47ec36"
+  },
+  {
+   "id": "com.yv5b0.ipaddock",
+   "name": "iPad Dock",
+   "version": "1.8",
+   "author": "kolbicz, Banana ; jinsb : YV5B0",
+   "description": "iPhone 上用 iPad 的 Dock，带最近应用。Dock 里禁用应用资源库：它用不了。改编自 Cyanide-terminus。",
+   "section": "Dock",
+   "file": "packages/com.yv5b0.ipaddock-1.8.json",
+   "sha256": "1db66a117a0350445c300e64141ac6a98986ab93e15dfe0ec8924d5e27bd4431"
+  },
+  {
+   "id": "com.yv5b0.minibar",
+   "name": "迷你小白条",
+   "version": "1.0.2",
+   "author": "YV5B0",
+   "description": "缩小屏幕底部 iOS 小白条：更短更细，随你调。手势不变。",
+   "section": "小白条",
+   "file": "packages/com.yv5b0.minibar-1.0.2.json",
+   "sha256": "8cb76755fd7664f5cd5247729181016e715b40f3e9cc26569024caf1e872d37b"
   }
  ]
 }
