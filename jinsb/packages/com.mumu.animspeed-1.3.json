@@ -1,0 +1,24 @@
+{
+ "id": "com.mumu.animspeed",
+ "name": "AnimSpeed 动画加速",
+ "version": "1.3",
+ "author": "MUMU",
+ "description": "Speed up SpringBoard animations. 1.0 = normal.",
+ "section": "SpringBoard",
+ "prefs": [
+  {
+   "key": "speed",
+   "title": "速度倍数",
+   "kind": "slider",
+   "default": 1.7,
+   "min": 1,
+   "max": 3,
+   "step": 0.1
+  },
+  {
+   "kind": "note",
+   "title": "改完立即生效；关掉插件恢复正常速度。Respring 后需重新 Inject。"
+  }
+ ],
+ "script": "const KEYS = [\"homeGestureCenterRowZoomUpSettings\",\"zoomUpSettings\",\"centerZoomSettings\",\"launchAppFromSwitcherSettings\",\"iconFadeInSettings\",\"iconZoomDownSettings\",\"switcherToHomeSettings\",\"homeScreenScaleSettings\",\"wallpaperScaleSettings\"];\nlet enabled = true, orig = {};\nfunction apply() {\n  try {\n    const domain = cls(\"SBAppSwitcherDomain\");\n    log(\"AnimSpeed domain\", domain ? \"ok\" : \"null\");\n    const root = domain.rootSettings();\n    log(\"AnimSpeed root\", root ? String(root) : \"null\");\n    const s = root.valueForKey_(\"animationSettings\");\n    log(\"AnimSpeed settings\", s ? String(s) : \"null\");\n    const speed = enabled ? Number(pref(\"speed\") || 1.7) : 1;\n    let n = 0;\n    for (const k of KEYS) {\n      try {\n        const sub = s.valueForKey_(k);\n        if (!sub) { log(\"AnimSpeed no sub\", k); continue; }\n        if (!(k in orig)) orig[k] = Number(sub.response());\n        log(\"AnimSpeed\", k, \"orig\", orig[k]);\n        sub.setResponse_(orig[k] / speed);\n        log(\"AnimSpeed\", k, \"now\", Number(sub.response()));\n        n++;\n      } catch (e) { log(\"AnimSpeed key error\", k, String(e)); }\n    }\n    log(\"AnimSpeed applied\", speed, \"to\", n);\n  } catch (e) { log(\"AnimSpeed error\", String(e)); }\n}\napply();\nonPrefs(apply);\nonSwitch(on => { enabled = on; apply(); });\n"
+}
