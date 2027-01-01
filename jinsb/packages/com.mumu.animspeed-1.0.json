@@ -1,0 +1,24 @@
+{
+ "id": "com.mumu.animspeed",
+ "name": "AnimSpeed 动画加速",
+ "version": "1.0",
+ "author": "MUMU",
+ "description": "Speed up SpringBoard animations. 1.0 = normal.",
+ "section": "SpringBoard",
+ "prefs": [
+  {
+   "key": "speed",
+   "title": "速度倍数",
+   "kind": "slider",
+   "default": 1.7,
+   "min": 1,
+   "max": 3,
+   "step": 0.1
+  },
+  {
+   "kind": "note",
+   "title": "改完立即生效；关掉插件恢复正常速度。Respring 后需重新 Inject。"
+  }
+ ],
+ "script": "// AnimSpeed: set CALayer speed on every SpringBoard window.\nlet enabled = true;\nfunction apply() {\n  const s = enabled ? Number(pref(\"speed\") || 1.7) : 1;\n  try {\n    const app = cls(\"UIApplication\").sharedApplication();\n    const wins = app.windows();\n    for (const w of wins) { try { w.layer().setSpeed_(s); } catch (e) {} }\n    const kw = app.keyWindow();\n    if (kw) { try { kw.layer().setSpeed_(s); } catch (e) {} }\n  } catch (e) { log(\"AnimSpeed error\", String(e)); }\n}\napply();\nevery(1, apply);\nonPrefs(apply);\nonSwitch(on => { enabled = on; apply(); log(\"AnimSpeed\", on ? \"on\" : \"off\"); });\nlog(\"AnimSpeed loaded, speed\", pref(\"speed\"));\n"
+}

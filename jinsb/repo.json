@@ -1,0 +1,16 @@
+{
+ "name": "MUMU Tweaks",
+ "description": "Animation speed for jinsb",
+ "packages": [
+  {
+   "id": "com.mumu.animspeed",
+   "name": "AnimSpeed 动画加速",
+   "version": "1.0",
+   "author": "MUMU",
+   "description": "Speed up SpringBoard animations. 1.0 = normal.",
+   "section": "SpringBoard",
+   "file": "packages/com.mumu.animspeed-1.0.json",
+   "sha256": "fa9c02259da8ceed84923f307d082ef7f43ff790e792c81f77b95444d22c6bc0"
+  }
+ ]
+}
