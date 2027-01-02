@@ -1710,12 +1710,12 @@
   {
    "id": "com.johndie.edgelauncher",
    "name": "Edge Launcher",
-   "version": "1.2.2",
+   "version": "1.2.3",
    "author": "Jond_ie",
-   "description": "作者：Jond_ie — 从屏幕边缘打开应用。按 InstaLauncher 2 功能复刻：经典/停靠/抽屉三种启动器、收藏夹、最近应用数量、隐藏应用、侧边条尺寸 XS–XL（细条高40–100点、触发宽12–32点，无图标，颜色跟随文本颜色）、启动器小/全屏、主题/背景透明度/边框/文本与选择颜色、角标、内置动作（代替 Activator）。固定段任意位置横拉弹出，按钮默认隐藏，松手即隐藏，滑到应用上松手打开。 默认值按用户 InstaLauncher 设置：右侧、位置77%、段高15%、青字全透明、最近0。",
+   "description": "作者：Jond_ie — 从屏幕边缘打开应用。按 InstaLauncher 2 功能复刻：经典/停靠/抽屉三种启动器、收藏夹、最近应用数量、隐藏应用、侧边条尺寸 XS–XL（细条高40–100点、触发宽12–32点，无图标，颜色跟随文本颜色）、启动器小/全屏、主题/背景透明度/边框/文本与选择颜色、角标、内置动作（代替 Activator）。按拼音/英文首字母 A–Z 分组排序（中文名取拼音首字母）。固定段任意位置横拉弹出，按钮默认隐藏，松手即隐藏，滑到应用上松手打开。 默认值按用户 InstaLauncher 设置：右侧、位置77%、段高15%、青字全透明、最近0。",
    "section": "小组件",
-   "file": "packages/com.johndie.edgelauncher-1.2.2.json",
-   "sha256": "e5b912c6462cc01bd9cfc2c3f63893287681863fe04f433d947ae1b1533457bc"
+   "file": "packages/com.johndie.edgelauncher-1.2.3.json",
+   "sha256": "e9d0bf91594f90ae641362df771405988d8731cd28930fbc7f705829268b1020"
   },
   {
    "id": "dev.0ruka.edgy",
