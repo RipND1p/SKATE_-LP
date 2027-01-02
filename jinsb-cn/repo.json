@@ -5229,6 +5229,16 @@
    "section": "06 应用增强 · 微信",
    "file": "packages/my.source.wechatantigroup-1.0.3.json",
    "sha256": "51969956cf7148ed3ef9b2b50446bf3acc10459c37fc638bb2739cfed067f549"
+  },
+  {
+   "id": "com.mumu.freeside-zh",
+   "name": "Freeside 汉化",
+   "version": "1.0",
+   "author": "MUMU",
+   "description": "作者：MUMU — 把 Freeside（com.freeside.app）的英文界面译成中文：首页/应用/源/设置/账户/证书/设备访问/安装/更新/卸载等主要文案，含账户页、证书与描述文件、安装选项、源与日志页。注入 Freeside 界面替换文本，不用重编译重签名，Freeside 更新后一般还能用。\n\n用法：刷新中文源安装本插件，打开开关，关 jinsb 重开再应用，然后打开 Freeside 看中文。\n\n覆盖不到：应用名、源里的应用介绍、日志正文、带名字的动态句子（如「某某安装中」）和系统弹窗仍可能是英文；个别 SwiftUI 文本若不是 UILabel 渲染也可能漏译，看到漏的截图发我补词典。",
+   "section": "应用",
+   "file": "packages/com.mumu.freeside-zh-1.0.json",
+   "sha256": "1d280afa87d365eacdc3c58f4b938c7afbc574fbd6271a9ec428cdfe5ec662f6"
   }
  ]
 }
