@@ -1,0 +1,224 @@
+{
+ "id": "com.johndie.edgelauncher",
+ "name": "Edge Launcher",
+ "version": "1.2.2",
+ "author": "Jond_ie",
+ "description": "作者：Jond_ie — 从屏幕边缘打开应用。按 InstaLauncher 2 功能复刻：经典/停靠/抽屉三种启动器、收藏夹、最近应用数量、隐藏应用、侧边条尺寸 XS–XL（细条高40–100点、触发宽12–32点，无图标，颜色跟随文本颜色）、启动器小/全屏、主题/背景透明度/边框/文本与选择颜色、角标、内置动作（代替 Activator）。固定段任意位置横拉弹出，按钮默认隐藏，松手即隐藏，滑到应用上松手打开。 默认值按用户 InstaLauncher 设置：右侧、位置77%、段高15%、青字全透明、最近0。",
+ "section": "小组件",
+ "prefs": [
+  {
+   "key": "mode",
+   "title": "启动器类型",
+   "kind": "choice",
+   "default": "经典",
+   "options": [
+    "经典",
+    "停靠",
+    "抽屉"
+   ]
+  },
+  {
+   "key": "side",
+   "title": "激活侧边",
+   "kind": "choice",
+   "default": "Right",
+   "options": [
+    "Left",
+    "Right"
+   ]
+  },
+  {
+   "key": "fixedPos",
+   "title": "固定位置（触发段固定在侧边，上下拖不动）",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "posPct",
+   "title": "固定位置（侧边 %，10 靠上，90 靠下）",
+   "kind": "slider",
+   "default": 77,
+   "min": 10,
+   "max": 90,
+   "step": 1
+  },
+  {
+   "key": "barPct",
+   "title": "固定段高度 %（触发段占屏幕高度，字母栏保底不小于每字12点）",
+   "kind": "slider",
+   "default": 15,
+   "min": 10,
+   "max": 100,
+   "step": 5
+  },
+  {
+   "title": "侧边按钮默认隐藏。固定段任意位置横拉即可弹出，不用摸把手；长按该段也能打开。松手即隐藏，滑到应用上松手打开。",
+   "kind": "note"
+  },
+  {
+   "key": "handle",
+   "title": "显示侧边按钮（侧边条）",
+   "kind": "switch",
+   "default": false
+  },
+  {
+   "key": "grabberSize",
+   "title": "侧边条尺寸",
+   "kind": "choice",
+   "default": "M",
+   "options": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ]
+  },
+  {
+   "key": "shrink",
+   "title": "空闲时缩小侧边条",
+   "kind": "switch",
+   "default": false
+  },
+  {
+   "title": "收藏/隐藏应用填 bundle id，多个用逗号分隔，如 com.apple.mobilesafari,com.tencent.xin。没有 App 选择器，只能手填。",
+   "kind": "note"
+  },
+  {
+   "key": "favorites",
+   "title": "收藏的应用（bundle id，逗号分隔）",
+   "kind": "text",
+   "default": ""
+  },
+  {
+   "key": "dock",
+   "title": "Dock 中的 App",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "recentCount",
+   "title": "最近的应用数量（0 关闭，1–5）",
+   "kind": "slider",
+   "default": 0,
+   "min": 0,
+   "max": 5,
+   "step": 1
+  },
+  {
+   "key": "hiddenApps",
+   "title": "隐藏的应用（bundle id，逗号分隔）",
+   "kind": "text",
+   "default": "com.apple.dt.XcodePreviews,com.apple.siri"
+  },
+  {
+   "key": "launcherSize",
+   "title": "启动器尺寸",
+   "kind": "choice",
+   "default": "小",
+   "options": [
+    "小",
+    "全屏"
+   ]
+  },
+  {
+   "key": "theme",
+   "title": "主题",
+   "kind": "choice",
+   "default": "跟随系统",
+   "options": [
+    "跟随系统",
+    "深色",
+    "浅色"
+   ]
+  },
+  {
+   "key": "bgAlpha",
+   "title": "背景透明度 %（0 全透明无模糊，越小越透）",
+   "kind": "slider",
+   "default": 0,
+   "min": 0,
+   "max": 100,
+   "step": 5
+  },
+  {
+   "key": "border",
+   "title": "边框",
+   "kind": "switch",
+   "default": false
+  },
+  {
+   "key": "textColor",
+   "title": "文本颜色",
+   "kind": "choice",
+   "default": "青色",
+   "options": [
+    "自动",
+    "白色",
+    "黑色",
+    "青色"
+   ]
+  },
+  {
+   "key": "selectionColor",
+   "title": "选择高亮颜色",
+   "kind": "choice",
+   "default": "蓝色",
+   "options": [
+    "蓝色",
+    "绿色",
+    "橙色",
+    "粉色",
+    "紫色"
+   ]
+  },
+  {
+   "key": "badges",
+   "title": "显示角标",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "badgeStyle",
+   "title": "角标样式",
+   "kind": "choice",
+   "default": "浅蓝",
+   "options": [
+    "红色",
+    "主题色",
+    "灰色",
+    "浅蓝"
+   ]
+  },
+  {
+   "title": "jinsb 没有 Activator，改为内置动作分组：主屏幕/应用切换器/控制中心/通知中心/搜索/截屏/锁屏/手电筒/相机。",
+   "kind": "note"
+  },
+  {
+   "key": "showActions",
+   "title": "显示内置动作分组",
+   "kind": "switch",
+   "default": false
+  },
+  {
+   "key": "actionPos",
+   "title": "动作在「经典」中的位置",
+   "kind": "choice",
+   "default": "底部",
+   "options": [
+    "顶部",
+    "靠近顶部",
+    "中间",
+    "靠近底部",
+    "底部"
+   ]
+  },
+  {
+   "key": "haptics",
+   "title": "触觉反馈",
+   "kind": "switch",
+   "default": true
+  }
+ ],
+ "script": "// Edge Launcher for jinsb, iOS 27: pull or hold the handle at the edge, slide to an app, let go to open it.\n// The idea is from InstaLauncher by Jonathan Winger-Lang. This is written from scratch.\n//\n// It shows the dock's apps, the recent ones and the first letters of all apps. Every message takes time on SpringBoard's\n// main thread, so icons and names are made a few at a time while nothing is touched, and a drag only moves what is there.\nconst VERSION = \"1.2.2\";\nconst TARGET = \"SBFloatingDockController\", ACTION = \"handlePresentFloatingDockHoverGesture:\", NAME = \"edgelauncher.\";\nconst HANDLE = [74, 34], OFF = 54;                            // trigger strip: 54 of 74 points off the edge, 20 points touchable\nconst PULL = 24, NUB = 8, IDLE = 5;                           // pulled this far it opens; idle, this much more is off the edge (12 left)\nconst LETTERS = 34, ICON = 52, COLUMNS = 4, ROW = 80, MOST = 28, STAR = \"★\", RECENT = \"↺\";\nconst BEGAN = 1, ENDED = 3;\nconst make = name => cls(name).alloc();\nconst color = name => cls(\"UIColor\").call(name);\nconst app = () => cls(\"UIApplication\").sharedApplication();\nconst has = (obj, sel) => !!obj && !!obj.call(\"respondsToSelector:\", sel);\nconst clamp = (v, low, high) => Math.min(Math.max(v, low), high);\nconst right = () => pref(\"side\") === \"Right\";\nconst mode = () => pref(\"mode\") || \"经典\";                    // 经典 Classic / 停靠 Dock / 抽屉 Drawer\nconst full = () => pref(\"launcherSize\") === \"全屏\";\nconst idsOf = key => String(pref(key) || \"\").split(/[,，\\s]+/).map(x => x.trim()).filter(Boolean);\nconst userHidden = () => idsOf(\"hiddenApps\");\nconst grabber = () => { const v = pref(\"grabberSize\"); return typeof v === \"number\" ? [\"XS\", \"S\", \"M\", \"L\", \"XL\"][v] || \"M\" : String(v || \"M\").trim().toUpperCase(); };\nconst touchW = () => ({ XS: 12, S: 16, M: 20, L: 26, XL: 32 })[grabber()] || 20;\nconst capH = () => ({ XS: 40, S: 55, M: 70, L: 85, XL: 100 })[grabber()] || 70;   // thin bar height per size; touchW() is the trigger width\nconst selColor = () => color({ \"蓝色\": \"systemBlueColor\", \"绿色\": \"systemGreenColor\", \"橙色\": \"systemOrangeColor\", \"粉色\": \"systemPinkColor\", \"紫色\": \"systemPurpleColor\" }[pref(\"selectionColor\")] || \"systemBlueColor\");\nconst hexColor = (r, g, b) => cls(\"UIColor\").call(\"colorWithRed:green:blue:alpha:\", r, g, b, 1);\nconst textColor = () => pref(\"textColor\") === \"青色\" ? hexColor(0, 1, 1) : pref(\"textColor\") === \"白色\" ? color(\"whiteColor\") : pref(\"textColor\") === \"黑色\" ? color(\"blackColor\") : pref(\"theme\") === \"深色\" ? color(\"whiteColor\") : pref(\"theme\") === \"浅色\" ? color(\"blackColor\") : color(\"labelColor\");\nconst send = (obj, sel, ...args) => has(obj, sel) ? obj.call(sel, ...args) : null;\nconst shared = (name, accessor) => { const c = cls(name); return has(c, accessor || \"sharedInstance\") ? c.call(accessor || \"sharedInstance\") : null; };\nconst onScene = accessor => { const scene = app().activeDisplayWindowScene ? app().activeDisplayWindowScene() : app().embeddedDisplayWindowScene(); return has(scene, accessor) ? scene.call(accessor) : null; };\n// Built-in actions instead of Activator (not available in jinsb); selectors verified in other jinsb tweaks.\nconst ACTIONS = [\n  { id: \"action:home\", name: \"主屏幕\", run: () => send(app(), \"_simulateHomeButtonPressWithCompletion:\", null) },\n  { id: \"action:switcher\", name: \"应用切换器\", run: () => send(onScene(\"switcherController\"), \"toggleMainSwitcherWithSource:animated:\", 1, true) },\n  { id: \"action:cc\", name: \"控制中心\", run: () => { const cc = onScene(\"controlCenterController\"); if (cc) send(cc, has(cc, \"isPresented\") && cc.isPresented() ? \"dismissAnimated:\" : \"presentAnimated:\", true); } },\n  { id: \"action:nc\", name: \"通知中心\", run: () => send(shared(\"SBCoverSheetPresentationManager\", \"sharedInstanceForMainDisplay\"), \"setCoverSheetPresented:animated:withCompletion:\", true, true, null) },\n  { id: \"action:search\", name: \"搜索\", run: () => send(app(), \"_toggleSearch\") },\n  { id: \"action:shot\", name: \"截屏\", run: () => send(app(), \"takeScreenshot\") },\n  { id: \"action:lock\", name: \"锁屏\", run: () => send(app(), \"_simulateLockButtonPress\") },\n  { id: \"action:torch\", name: \"手电筒\", run: () => { const l = shared(\"SBUIFlashlightController\"); if (l && has(l, \"setLevel:\")) { if (l.level() > 0) { l.call(\"setLevel:\", 0); send(l, \"coolDown\"); } else { send(l, \"warmUp\"); l.call(\"setLevel:\", 2); } } } },\n  { id: \"action:camera\", name: \"相机\", run: () => app().call(\"launchApplicationWithIdentifier:suspended:\", \"com.apple.camera\", false) },\n];\nconst segH = () => H * clamp(Number(pref(\"barPct\")) || 15, 10, 100) / 100;   // the whole trigger segment, not just the capsule\nconst fixedY = () => H * clamp(Number(pref(\"posPct\")) || 50, 10, 90) / 100 - segH() / 2;   // top of the segment\nlet on = true, locked = false, landscape = false, ui = null, kit = null, state = null, W = 0, H = 0;\nlet apps = null, count = -1, dock = [], recent = [];          // apps: [{ id, name, letter }] by name\nlet open = null;                                              // { sections, step, top, index, at, stays, page, x, y }\nlet drag = null;                                              // { name, sideways, y, reach, at }: the finger on the handle\nlet handleY = 0, nubbed = false, idleId = 0, listsId = 0, warming = false, lastSeg = 0;\nconst pages = new Map(), pictures = new Map();\nlet hidden = [];                                              // apps hidden with Face ID stay hidden, their letter too\n\n// The block-based animation methods can't be used from a script.\nfunction animate(seconds, change) {\n  const view = cls(\"UIView\");\n  view.call(\"beginAnimations:context:\", null, null);\n  try {\n    view.setAnimationDuration_(seconds);\n    view.setAnimationCurve_(2);                               // ease out\n    view.setAnimationBeginsFromCurrentState_(true);\n    change();\n  } finally { view.call(\"commitAnimations\"); }\n}\nconst shift = (view, x) => view.setTransform_([1, 0, 0, 1, x, 0]);\nfunction tick() { if (pref(\"haptics\")) ui.haptic.impactOccurred(); }\n\n// ---- the apps ----\nfunction letterOf(name) {\n  const c = name.normalize(\"NFD\").trim().charAt(0).toUpperCase();\n  return /\\p{L}/u.test(c) ? c : \"#\";\n}\nfunction read() {                                             // all names in one message, not one for each app\n  const all = cls(\"SBApplicationController\").sharedInstance(), get = key => all.call(\"valueForKeyPath:\", \"allInstalledApplications.\" + key);\n  const ids = get(\"bundleIdentifier\"), names = get(\"displayName\"), off = get(\"hasHiddenTag\");\n  if (![ids, names, off].every(Array.isArray) || ids.length !== names.length || ids.length !== off.length) throw new Error(\"no list of apps\");\n  apps = ids.map((id, i) => ({ id, name: typeof names[i] === \"string\" ? names[i] : \"\", off: off[i] })).filter(a => typeof a.id === \"string\" && a.name && !a.off);\n  apps.forEach(a => { a.letter = letterOf(a.name); });\n  apps.sort((a, b) => a.name.localeCompare(b.name));\n  count = ids.length;\n  forget();\n}\nfunction forget() {                                           // the next time everything is made again\n  pages.forEach(page => page.view.removeFromSuperview());\n  pages.clear();\n}\nfunction readHidden() {\n  const k = cls(\"APApplication\"), found = k ? k.hiddenAppBundleIdentifiers() : [], ids = Array.isArray(found) ? found : found ? found.allObjects() : [];\n  hidden = ids.map(String);\n}\nfunction picture(id) {\n  if (!pictures.has(id)) pictures.set(id, cls(\"UIImage\").call(\"_applicationIconImageForBundleIdentifier:format:scale:\", id, 2, device.scale));\n  return pictures.get(id);\n}\nconst named = id => apps.find(a => a.id === id && !hidden.includes(id) && !userHidden().includes(id));\nfunction dockApps() {\n  const dock = cls(\"SBIconController\").sharedInstance().iconManager().rootFolderController().rootFolderView().dockView(), icons = dock && dock.dockListView().model().icons();\n  return (Array.isArray(icons) ? icons : []).filter(icon => has(icon, \"applicationBundleID\")).map(icon => named(icon.applicationBundleID())).filter(Boolean);\n}\nfunction recentApps() {\n  const found = [];\n  let layouts = cls(\"SBMainSwitcherControllerCoordinator\").sharedInstance().recentAppLayouts();\n  if (!Array.isArray(layouts)) layouts = [];\n  for (const layout of layouts) {\n    if (found.length >= 8) break;\n    const items = layout.allItems(), item = Array.isArray(items) ? items.find(i => has(i, \"bundleIdentifier\")) : null, a = item && named(item.bundleIdentifier());\n    if (a && !found.includes(a)) found.push(a);\n  }\n  return found;\n}\n\n// The dock's and the recent apps are looked up after an app was opened or closed, not when the handle is touched.\nfunction readLists() { dock = dockApps(); recent = recentApps(); }\nfunction listsSoon() {\n  const id = ++listsId;\n  after(0.8, () => {\n    if (id !== listsId || !ui || !on || locked) return;\n    if (open || drag) return listsSoon();\n    try { readLists(); warm(); } catch (e) { log(\"Edge Launcher: apps\", String(e)); }\n  });\n}\n\n// ---- what is on the screen ----\nfunction label(font, tint, frame) {\n  const l = make(\"UILabel\").initWithFrame_(frame);\n  l.setFont_(font);\n  l.setTextColor_(tint);\n  l.setTextAlignment_(1);\n  return l;\n}\nfunction gesture(kind, name, view) {\n  const g = make(kind).call(\"initWithTarget:action:\", ui.target, ACTION);\n  g.setName_(NAME + name);\n  view.addGestureRecognizer_(g);\n  return g;\n}\nfunction build() {\n  const scene = app().windowSceneManager().embeddedDisplayWindowScene();\n  if (!scene) throw new Error(\"no window scene\");\n  const size = scene.screen().bounds(), font = (points, weight) => cls(\"UIFont\").call(\"systemFontOfSize:weight:\", points, weight);\n  W = Math.min(size[2], size[3]); H = Math.max(size[2], size[3]);\n  kit = { name: font(11, 0), title: font(15, 0.4), text: color(\"labelColor\"), white: color(\"whiteColor\") };\n  state = make(\"NSUserDefaults\").initWithSuiteName_(\"com.johndie.edgelauncher.jinsb\");\n  handleY = pref(\"fixedPos\") ? fixedY() : (Number(state.objectForKey_(\"handleY\")) || H * 0.45) + HANDLE[1] / 2 - segH() / 2;\n  const window = make(\"SBFTouchPassThroughWindow\").call(\"initWithWindowScene:role:debugName:\", scene, null, \"Edge Launcher\");\n  window.setHidden_(true);\n  window.setFrame_([0, 0, W, H]);\n  window.setWindowLevel_(1500);\n  window.setBackgroundColor_(color(\"clearColor\"));\n  whenGone(window, \"setHidden:\", 1);\n  ui = { window, target: make(TARGET), bars: [] };\n  ui.shade = make(\"UIView\").initWithFrame_([0, 0, W, H]);\n  ui.shade.setBackgroundColor_(color(\"blackColor\").call(\"colorWithAlphaComponent:\", 0.3));\n  ui.shade.setAlpha_(0);                                      // takes no touches like this\n  window.addSubview_(ui.shade);\n\n  ui.panel = make(\"UIView\").initWithFrame_([0, 0, W, H]);     // the letters and the card, off the edge while closed\n  ui.panel.setUserInteractionEnabled_(false);\n  window.addSubview_(ui.panel);\n  ui.card = make(\"UIVisualEffectView\").initWithEffect_(cls(\"UIBlurEffect\").call(\"effectWithStyle:\", 8));      // systemMaterial, readable on any app\n  ui.card.setClipsToBounds_(true);\n  ui.card.layer().setCornerRadius_(26);\n  ui.panel.addSubview_(ui.card);\n  ui.content = ui.card.contentView();\n  ui.marker = make(\"UIView\").initWithFrame_([0, 0, ICON + 16, ROW]);\n  ui.marker.setBackgroundColor_(color(\"tertiarySystemFillColor\"));\n  ui.marker.layer().setCornerRadius_(14);\n  ui.marker.setHidden_(true);\n  ui.content.addSubview_(ui.marker);\n  ui.letters = make(\"UIView\").initWithFrame_([0, 0, LETTERS, H]);\n  ui.panel.addSubview_(ui.letters);\n  ui.spot = make(\"UIView\").initWithFrame_([0, 0, 26, 26]);\n  ui.spot.setBackgroundColor_(color(\"systemBlueColor\"));\n  ui.spot.layer().setCornerRadius_(13);\n  ui.letters.addSubview_(ui.spot);\n\n  ui.handle = make(\"UIView\").initWithFrame_([0, 0, HANDLE[0], segH()]);   // tall invisible trigger segment; capsule is centered inside\n  const layer = ui.handle.layer();\n  layer.setShadowOpacity_(0.4);\n  layer.setShadowRadius_(4);\n  layer.setShadowOffset_([0, 0]);\n  ui.handle.setIsAccessibilityElement_(true);\n  ui.handle.setAccessibilityLabel_(\"Edge Launcher\");\n  ui.handle.setAccessibilityTraits_(1);                       // button\n  ui.bar = make(\"UIView\").initWithFrame_([0, 0, 5, capH()]);   // InstaLauncher-style thin bar, no icon\n  ui.bar.setUserInteractionEnabled_(false);\n  ui.bar.setClipsToBounds_(true);\n  ui.bar.layer().setCornerRadius_(2.5);\n  ui.handle.addSubview_(ui.bar);\n  window.addSubview_(ui.handle);\n  ui.haptic = make(\"UIImpactFeedbackGenerator\").initWithStyle_(0);\n  gesture(\"UIPanGestureRecognizer\", \"pan\", ui.handle);\n  gesture(\"UILongPressGestureRecognizer\", \"hold\", ui.handle).setMinimumPressDuration_(0.2);\n  const press = gesture(\"UILongPressGestureRecognizer\", \"shade\", ui.shade);\n  press.setMinimumPressDuration_(0);\n  press.setAllowableMovement_(10000);\n  landscape = app().activeInterfaceOrientation() >= 3;\n  arrange();\n  show();\n  startIdle();\n}\nconst away = () => right() ? W : -W;                          // where the panel is while closed\nfunction placeHandle(y) {\n  const seg = segH();\n  handleY = clamp(y, 0, Math.max(0, H - seg));\n  const out = HANDLE[0] - touchW() + (nubbed ? NUB : 0);\n  ui.handle.setFrame_([right() ? W - HANDLE[0] + out : -out, handleY, HANDLE[0], seg]);\n}\nfunction shapeHandle() {\n  placeHandle(handleY);\n  const seg = segH(), mid = seg / 2;\n  lastSeg = seg;\n  const edge = touchW() - (nubbed ? NUB : 0);                  // visible strip width; screen edge in handle coords\n  ui.bar.setFrame_([right() ? edge - 7 : HANDLE[0] - edge + 2, mid - capH() / 2, 5, capH()]);   // 5pt bar, 2pt inset from edge, centered in segment\n  ui.bar.setBackgroundColor_(textColor());\n}\nfunction arrange() {                                          // only while closed\n  shift(ui.handle, 0);\n  shift(ui.panel, away());\n  ui.letters.setFrame_([right() ? W - LETTERS - 4 : 4, 0, LETTERS, H]);\n  const showBtn = !!pref(\"handle\");\n  const bg = pref(\"bgAlpha\") == null ? 0 : clamp(Number(pref(\"bgAlpha\")), 0, 100);\n  ui.card.setEffect_(bg <= 0 ? null : cls(\"UIBlurEffect\").call(\"effectWithStyle:\", pref(\"theme\") === \"深色\" ? 2 : pref(\"theme\") === \"浅色\" ? 1 : 8));\n  ui.card.setAlpha_(bg <= 0 ? 1 : 0.55 + 0.45 * bg / 100);   // 0 = fully transparent, no blur, text/icons stay opaque\n  ui.shade.setBackgroundColor_(color(\"blackColor\").call(\"colorWithAlphaComponent:\", bg <= 0 ? 0.01 : 0.3));\n  ui.card.layer().setBorderWidth_(pref(\"border\") ? 1 : 0);\n  ui.card.layer().setBorderColor_(selColor().call(\"colorWithAlphaComponent:\", 0.6).CGColor());\n  ui.spot.setBackgroundColor_(selColor());\n  ui.marker.setBackgroundColor_(selColor().call(\"colorWithAlphaComponent:\", 0.35));\n  ui.bar.setBackgroundColor_(textColor());\n  ui.handle.setAlpha_(showBtn ? 1 : 0.01);                    // hidden by default, still takes touches\n  ui.handle.layer().setShadowOpacity_(showBtn ? 0.4 : 0);    // no shadow ghost when hidden\n  shapeHandle();\n}\nfunction setNubbed(nub) {\n  if (nubbed === nub) return;\n  nubbed = nub;\n  animate(0.3, shapeHandle);\n}\nfunction startIdle() {\n  const id = ++idleId;\n  if (pref(\"shrink\")) after(IDLE, () => { if (id === idleId && on && !open && !drag) setNubbed(true); });\n}\nfunction show() { if (ui) ui.window.setHidden_(!on || locked || landscape); }\n\n// ---- open ----\nfunction sectionsNow() {\n  const uh = userHidden(), seen = found => found.filter(a => !hidden.includes(a.id) && !uh.includes(a.id));\n  const favs = idsOf(\"favorites\").map(named).filter(Boolean);\n  const recN = clamp(Math.round(Number(pref(\"recentCount\")) || 0), 0, 5);\n  const recs = recN ? seen(recent).slice(0, recN) : [];\n  const actionSec = pref(\"showActions\") ? { title: \"⚡\", name: \"动作\", apps: ACTIONS } : null;\n  if (mode() === \"停靠\") {                                     // Dock: favorites + dock + recents in one panel\n    const list = [...favs, ...seen(dock), ...recs].filter((a, i, all) => all.indexOf(a) === i);\n    return [{ title: \"★\", name: \"停靠\", apps: list.length ? list : seen(apps).slice(0, 10) }, ...(actionSec ? [actionSec] : [])].filter(x => x.apps.length);\n  }\n  if (mode() === \"抽屉\") {                                     // Drawer: favorites pinned, then every app A-Z in one grid\n    const rest = seen(apps).filter(a => !favs.includes(a));\n    return [{ title: \"▦\", name: \"全部应用\", apps: [...favs, ...rest] }, ...(actionSec ? [actionSec] : [])].filter(x => x.apps.length);\n  }\n  const list = [];\n  if (favs.length) list.push({ title: \"♥\", name: \"收藏夹\", apps: favs });\n  if (pref(\"dock\")) list.push({ title: STAR, name: \"Dock\", apps: seen(dock) });\n  if (recs.length) list.push({ title: RECENT, name: \"最近的应用\", apps: recs });\n  for (const a of apps) {\n    if (hidden.includes(a.id) || uh.includes(a.id)) continue;\n    const sec = list[list.length - 1];\n    if (sec && sec.title === a.letter) sec.apps.push(a);\n    else { const known = list.find(x => x.title === a.letter); if (known) known.apps.push(a); else list.push({ title: a.letter, name: a.letter, apps: [a] }); }\n  }\n  const out = list.filter(x => x.apps.length);\n  if (actionSec) {                                             // Activator-actions position in Classic\n    const at = { \"顶部\": 0, \"靠近顶部\": Math.min(1, out.length), \"中间\": Math.floor(out.length / 2), \"靠近底部\": Math.max(0, out.length - 1), \"底部\": out.length }[pref(\"actionPos\")] ?? out.length;\n    out.splice(at, 0, actionSec);\n  }\n  return out;\n}\n// Everything for opening, still off the edge. At a pull this happens before the handle has moved far enough.\nfunction prepare(y) {\n  const now = cls(\"SBApplicationController\").sharedInstance().call(\"valueForKeyPath:\", \"allInstalledApplications.@count\");\n  if (!apps || Number(now) !== count) { read(); readLists(); }\n  readHidden();\n  const sections = sectionsNow();\n  if (!sections.length) return null;\n  const barH = H * clamp(Number(pref(\"barPct\")) || 15, 10, 100) / 100;\n  const step = clamp(barH / sections.length, 12, 24), all = step * sections.length;   // letters keep a 12pt floor even if the trigger segment is short\n  const center = pref(\"fixedPos\") ? H * clamp(Number(pref(\"posPct\")) || 50, 10, 90) / 100 : handleY + segH() / 2;\n  const top = clamp(center - all / 2, 75, Math.max(75, H - 75 - all));\n  const next = { sections, step, top, index: -1, at: -1, stays: false, mode: mode() };\n  const titles = sections.map(s => s.title).join(\"\");\n  if (ui.titles !== titles) {\n    ui.bars.forEach(l => l.removeFromSuperview());\n    const font = cls(\"UIFont\").call(\"systemFontOfSize:weight:\", Math.min(13, step - 3), 0.3);\n    ui.bars = sections.map((s, i) => { const l = label(font, textColor(), [0, top + step * i, LETTERS, step]); l.setText_(s.title); ui.letters.addSubview_(l); return l; });\n    ui.titles = titles;\n  }\n  ui.bars.forEach((l, i) => l.setFrame_([0, top + step * i, LETTERS, step]));\n  choose(next, y === null ? 0 : sectionAt(next, y), false);\n  return next;\n}\nfunction reveal(next) {\n  if (!next) return back();\n  open = next;\n  idleId++;\n  tick();\n  animate(0.25, () => { shift(ui.panel, 0); shift(ui.handle, right() ? HANDLE[0] : -HANDLE[0]); ui.shade.setAlpha_(1); });\n}\nfunction back() {                                             // not pulled far enough\n  animate(0.25, () => { shift(ui.handle, 0); ui.shade.setAlpha_(0); });\n  startIdle();\n}\nconst sectionAt = (o, y) => clamp(Math.floor((y - o.top) / o.step), 0, o.sections.length - 1);\nfunction pageFor(section) {                                    // its icons may still be missing\n  const most = mode() === \"抽屉\" ? 50 : mode() === \"停靠\" ? 20 : full() ? 40 : MOST;\n  const list = section.apps.slice(0, most), key = section.title + mode() + (full() ? \"F\" : \"\"), ids = list.map(a => a.id).join();\n  const old = pages.get(key);\n  if (old && old.ids === ids) return old;\n  if (old) old.view.removeFromSuperview();\n  const cols = mode() === \"经典\" && !full() ? COLUMNS : 5, rowH = mode() === \"抽屉\" ? 68 : ROW;\n  const rows = Math.max(1, Math.ceil(list.length / cols)), width = full() || mode() !== \"经典\" ? W - LETTERS - 16 : W - LETTERS - 32, cell = (width - 16) / cols, height = Math.min(rows * rowH + 48, H - 110);\n  const view = make(\"UIView\").initWithFrame_([0, 0, width, height]), title = label(kit.title, textColor(), [16, 12, width - 32, 20]);\n  title.setText_(section.name);\n  title.setTextAlignment_(0);\n  view.addSubview_(title);\n  view.setHidden_(true);\n  ui.content.addSubview_(view);\n  const page = { view, ids, list, width, height, cell, cols, rowH, made: 0 };\n  pages.set(key, page);\n  return page;\n}\nfunction badgeOf(id) {\n  try {\n    const ctrl = shared(\"SBApplicationController\"), sbApp = ctrl && has(ctrl, \"applicationWithBundleIdentifier:\") ? ctrl.applicationWithBundleIdentifier_(id) : null;\n    if (!sbApp) return \"\";\n    const v = has(sbApp, \"badgeValue\") ? sbApp.badgeValue() : has(sbApp, \"badgeNumberOrString\") ? sbApp.badgeNumberOrString() : null;\n    const n = Number(v); return v && n > 0 ? String(n > 99 ? \"99+\" : n) : typeof v === \"string\" && v ? v : \"\";\n  } catch (e) { return \"\"; }\n}\nfunction addIcon(page) {\n  const i = page.made++, a = page.list[i], x = 8 + page.cell * (i % page.cols), y = 40 + page.rowH * Math.floor(i / page.cols);\n  const icon = Math.min(ICON, page.rowH - 24);\n  if (a.run) {                                                 // built-in action: glyph instead of an app icon\n    const g = label(cls(\"UIFont\").call(\"systemFontOfSize:weight:\", 30, 0.3), selColor(), [x, y + 4, page.cell, 40]);\n    g.setText_({ \"action:home\": \"⌂\", \"action:switcher\": \"▦\", \"action:cc\": \"⚙\", \"action:nc\": \"☰\", \"action:search\": \"⌕\", \"action:shot\": \"▣\", \"action:lock\": \"🔒\", \"action:torch\": \"🔦\", \"action:camera\": \"📷\" }[a.id] || \"⚡\");\n    page.view.addSubview_(g);\n  } else {\n    const image = make(\"UIImageView\").initWithFrame_([x + (page.cell - icon) / 2, y + 4, icon, icon]);\n    image.setImage_(picture(a.id));\n    page.view.addSubview_(image);\n    const badge = pref(\"badges\") === false ? \"\" : badgeOf(a.id);\n    if (badge) {\n      const b = label(cls(\"UIFont\").call(\"systemFontOfSize:weight:\", 11, 0.5), color(\"whiteColor\"), [x + (page.cell + icon) / 2 - 12, y, 24, 18]);\n      b.setText_(badge); b.setBackgroundColor_(pref(\"badgeStyle\") === \"浅蓝\" ? hexColor(0.435, 0.698, 1) : pref(\"badgeStyle\") === \"主题色\" ? selColor() : pref(\"badgeStyle\") === \"灰色\" ? color(\"systemGrayColor\") : color(\"systemRedColor\")); if (pref(\"badgeStyle\") === \"浅蓝\") { b.layer().setBorderWidth_(1); b.layer().setBorderColor_(hexColor(0, 1, 1).CGColor()); }\n      b.layer().setCornerRadius_(9); b.setClipsToBounds_(true);\n      page.view.addSubview_(b);\n    }\n  }\n  const name = label(kit.name, textColor(), [x + 2, y + page.rowH - 20, page.cell - 4, 15]);\n  name.setText_(a.name);\n  page.view.addSubview_(name);\n}\nfunction pageOf(section) {\n  const page = pageFor(section);\n  while (page.made < page.list.length) addIcon(page);\n  return page;\n}\n// One icon at a time, with time for SpringBoard in between, and never during a touch.\nfunction warm() {\n  if (warming) return;\n  warming = true;\n  const next = () => {\n    if (!on || locked) { warming = false; return; }\n    if (open || drag) return after(0.5, next);\n    try {\n      const section = sectionsNow().find(s => { const p = pages.get(s.title), list = s.apps.slice(0, MOST); return !p || p.ids !== list.map(a => a.id).join() || p.made < p.list.length; });\n      if (!section) { warming = false; return; }\n      const page = pageFor(section);\n      if (page.made < page.list.length) addIcon(page);\n    } catch (e) { warming = false; return log(\"Edge Launcher: icons\", String(e)); }\n    after(0.03, next);\n  };\n  after(0.03, next);\n}\nfunction choose(o, index, moving) {\n  if (index === o.index) return;\n  const page = pageOf(o.sections[index]), middle = o.top + o.step * (index + 0.5);\n  if (ui.page && ui.page !== page) ui.page.view.setHidden_(true);\n  o.index = index;\n  o.page = ui.page = page;\n  o.x = right() ? (full() || o.mode !== \"经典\" ? 8 : 16) : LETTERS + 8;\n  o.y = o.mode === \"抽屉\" || full() ? clamp((H - page.height) / 2, 50, H - 50 - page.height) : clamp(middle - 60, 60, H - 60 - page.height);\n  const place = () => { ui.card.setFrame_([o.x, o.y, page.width, page.height]); ui.spot.setFrame_([LETTERS / 2 - 13, middle - 13, 26, 26]); };\n  if (moving) { animate(0.15, place); tick(); } else place();\n  page.view.setHidden_(false);\n  mark(o, -1);\n}\nfunction mark(o, at) {\n  if (at === o.at) return;\n  o.at = at;\n  if (at < 0) return ui.marker.setHidden_(true);\n  const page = o.page;\n  ui.marker.setFrame_([8 + page.cell * (at % page.cols) + 2, 40 + page.rowH * Math.floor(at / page.cols), page.cell - 4, page.rowH - 2]);\n  ui.marker.setHidden_(false);\n  tick();\n}\n// How far from the edge still counts as the letters: a finger that has just pulled the handle is a bit further in.\nconst onLetters = x => (right() ? W - x : x) < Math.max(LETTERS + 12, drag && drag.reach || 0);\nfunction move(x, y) {\n  if (open.mode === \"经典\" && onLetters(x)) { choose(open, sectionAt(open, y), true); return mark(open, -1); }\n  const page = open.page, column = Math.floor((x - open.x - 8) / page.cell), row = Math.floor((y - open.y - 40) / page.rowH), at = row * page.cols + column;\n  mark(open, column >= 0 && column < page.cols && row >= 0 && at < page.list.length ? at : -1);\n}\nfunction close() {\n  if (!open) return;\n  open = null;\n  ui.marker.setHidden_(true);\n  animate(0.25, () => { shift(ui.panel, away()); shift(ui.handle, 0); ui.shade.setAlpha_(0); });\n  startIdle();\n}\nfunction closeNow() {                                         // no animation: a setting changed, locked or switched off\n  open = null; drag = null; idleId++;\n  ui.marker.setHidden_(true);\n  ui.shade.setAlpha_(0);\n  arrange();\n}\nfunction finish(x, y) {\n  move(x, y);\n  const chosen = open.at < 0 ? null : open.page.list[open.at];\n  if (chosen && chosen.run) { close(); return chosen.run(); }\n  if (chosen) { close(); return app().call(\"launchApplicationWithIdentifier:suspended:\", chosen.id, false); }\n  close();                                                    // let go anywhere else: it hides, InstaLauncher style\n}\n\n// ---- gestures ----\nhook(TARGET, ACTION, (self, orig, recognizer) => {\n  if (!recognizer) return orig();\n  let step, name;\n  if (drag) { step = recognizer.call(\"state\"); if (step !== BEGAN) name = drag.name; }      // a drag asks for as little as it can\n  if (!name) name = String(recognizer.name());\n  if (!name.startsWith(NAME)) return orig();\n  // An error must end here: jinsb would hand the recognizer to iOS's own method.\n  try {\n    if (!ui || !on || locked) { drag = null; return; }\n    touched(name.slice(NAME.length), step || recognizer.call(\"state\"), recognizer);\n  } catch (e) { log(\"Edge Launcher:\", String(e)); try { closeNow(); } catch (e2) { open = null; drag = null; } }\n});\nfunction touched(name, step, recognizer) {\n  if (name === \"pan\") return panned(step, recognizer);\n  if (step === BEGAN) drag = { name: NAME + name, reach: 0 };\n  if (step > ENDED) { drag = null; return close(); }\n  const [x, y] = recognizer.locationInView_(ui.window);\n  if (step === BEGAN && !open) { setNubbed(false); return reveal(prepare(y)); }\n  if (open) { if (step === ENDED) finish(x, y); else move(x, y); }\n  if (step === ENDED) drag = null;\n}\n// Sideways pulls the launcher in, up and down moves the handle. The first movement decides.\nfunction panned(step, recognizer) {\n  if (step === BEGAN) {\n    const [vx, vy] = recognizer.velocityInView_(ui.window);\n    idleId++;\n    drag = { name: NAME + \"pan\", sideways: Math.abs(vx) >= Math.abs(vy), y: handleY, reach: 0, at: Date.now() };\n    if (drag.sideways && (right() ? -vx : vx) > 0) { setNubbed(false); drag.next = prepare(recognizer.locationInView_(ui.window)[1]); }\n    return;\n  }\n  if (!drag) return;\n  const ended = step >= ENDED;\n  if (drag.over) { if (ended) drag = null; return; }\n  if (open) {\n    if (step > ENDED) { drag = null; return close(); }\n    const [x, y] = recognizer.locationInView_(ui.window);\n    if (ended) finish(x, y); else move(x, y);                 // let go: open the app under the finger, else hide\n    if (ended) drag = null;\n    return;\n  }\n  const moved = recognizer.translationInView_(ui.window);\n  if (!drag.sideways) {\n    if (pref(\"fixedPos\")) { if (ended) { drag = null; startIdle(); } return; }\n    placeHandle(drag.y + moved[1]);\n    if (ended) { drag = null; state.call(\"setObject:forKey:\", handleY + segH() / 2 - HANDLE[1] / 2, \"handleY\"); startIdle(); }\n    return;\n  }\n  const toward = right() ? -1 : 1, pulled = moved[0] * toward;\n  if (step <= ENDED && drag.next && pulled >= PULL) {\n    const [x, y] = recognizer.locationInView_(ui.window);\n    drag.reach = Math.min((right() ? W - x : x) + 24, 100);\n    reveal(drag.next);\n    if (ended) { if (open) finish(x, y); drag = null; }       // pulled and let go in one go: same rule\n    return;\n  }\n  if (ended) { drag = null; return back(); }\n  if (pulled < -8) return setNubbed(true);\n  if (!drag.next) return;\n  shift(ui.handle, Math.max(0, pulled) * toward);\n  ui.shade.setAlpha_(clamp(pulled / PULL, 0, 1) * 0.5);\n}\n\n// ---- when it is not there ----\nhook(\"SBLockStateAggregator\", \"_updateLockState\", (self, orig) => {\n  orig();\n  const now = self.lockState() !== 0;\n  if (now === locked) return;\n  locked = now;\n  if (!ui) return;\n  if (locked) closeNow(); else { startIdle(); listsSoon(); }\n  show();\n});\n// SBWallpaperController is told about every rotation.\nhook(\"SBWallpaperController\", \"activeInterfaceOrientationDidChangeToOrientation:willAnimateWithDuration:fromOrientation:\", (self, orig, to) => {\n  orig();\n  const now = to >= 3;\n  if (now === landscape) return;\n  landscape = now;\n  if (ui) { closeNow(); show(); startIdle(); }\n});\n// Out of the way as soon as something else begins: home, the App Switcher, another app, Control Center, Notification Center.\nfunction leave() {\n  if (!open) return;\n  if (drag) drag.over = true;                                 // the finger may still be down, it opens nothing more\n  try { close(); } catch (e) { log(\"Edge Launcher:\", String(e)); }\n}\nhook(\"SBFluidSwitcherViewController\", \"layoutStateTransitionCoordinator:transitionDidBeginWithTransitionContext:\", (self, orig) => { orig(); leave(); });\nhook(\"SBControlCenterController\", \"_willPresent\", (self, orig) => { leave(); orig(); });\nhook(\"SBCoverSheetPresentationManager\", \"_prepareForPresentationTransitionForUserGesture:\", (self, orig) => { leave(); orig(); });\nhook(\"SpringBoard\", \"frontDisplayDidChange:\", (self, orig) => { orig(); if (ui && on) listsSoon(); });\nonPrefs(() => { forget(); if (ui) ui.titles = null; if (ui) { const center = handleY + (lastSeg || segH()) / 2; nubbed = false; closeNow(); placeHandle(pref(\"fixedPos\") ? fixedY() : center - segH() / 2); arrange(); startIdle(); } });\nonSwitch(value => { on = !!value; if (ui) { closeNow(); show(); if (on) { startIdle(); listsSoon(); } } });\nafter(1.5, () => {\n  locked = !!cls(\"SBLockScreenManager\").sharedInstance().isUILocked();\n  read();\n  readHidden();\n  readLists();\n  build();\n  warm();\n  log(\"Edge Launcher\", VERSION, \"ready,\", apps.length, \"apps\");\n});\n"
+}
