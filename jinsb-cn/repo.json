@@ -1,6 +1,6 @@
 {
  "name": "RlPNDlP中文源",
- "description": "John Herry 等 30 个插件源中文翻译合并版，共 509 个插件",
+ "description": "John Herry 等 30 个插件源中文翻译合并版，共 510 个插件",
  "packages": [
   {
    "id": "com.lober26.clockfix",
@@ -2462,12 +2462,12 @@
   {
    "id": "com.34306.lockhtml",
    "name": "锁屏网页",
-   "version": "1.3-zh1",
+   "version": "1.3-zh2",
    "author": "jxyytf · 007over汉化",
    "description": "作者：jxyytf · 007over汉化 — ⚠️注意 · 锁屏背后显示实时网页或动画 HTML：可用内置动画，或指向任意 URL（自托管页面、着色器、CodePen）。位于壁纸之上、时钟与通知之下。（同类「动态/视频壁纸」10 选 1，勿同时启用）",
    "section": "锁屏",
-   "file": "packages/com.34306.lockhtml-1.3-zh1.json",
-   "sha256": "2d596e366fb0d38c635622b20bd13c03450f5ed174ddfb1b27a86f51fa548ca0"
+   "file": "packages/com.34306.lockhtml-1.3-zh2.json",
+   "sha256": "002c82614c3c718e367bbb9040a9504096c0b45c2990d49cdbb37ce9111a13a2"
   },
   {
    "id": "com.cla33ic.lockicon",
@@ -3502,12 +3502,12 @@
   {
    "id": "com.34306.videolockscreen",
    "name": "锁屏视频",
-   "version": "1.8-zh1",
+   "version": "1.8-zh2",
    "author": "jxyytf · 007over汉化",
    "description": "作者：jxyytf · 007over汉化 — 锁屏背后循环播放视频。把片段以 lockscreen.mov 或 lockscreen.mp4 存入「文件」中的 jinsb 文件夹。（同类「动态/视频壁纸」10 选 1，勿同时启用）",
    "section": "锁屏",
-   "file": "packages/com.34306.videolockscreen-1.8-zh1.json",
-   "sha256": "bbe488c4d17ea8e1da2de36a8004c9d707c685aef9fa75a6236884aed3077fdf"
+   "file": "packages/com.34306.videolockscreen-1.8-zh2.json",
+   "sha256": "a89f8943708a9e555ba126c2f11c5987acbeb48d1eb45c847ed8831fa0e669a8"
   },
   {
    "id": "com.butterflycrusader.videowallpaper",
@@ -4303,12 +4303,12 @@
   {
    "id": "com.jxyytf.volumebar",
    "name": "彩色音量条",
-   "version": "1.0",
+   "version": "1.0-zh1",
    "author": "jxyytf",
    "description": "自定义 iOS 音量条的颜色、形状和左右位置，拖动调节照常可用。",
    "section": "系统",
-   "file": "packages/com.jxyytf.volumebar-1.0.json",
-   "sha256": "ab123dc286571acec15a784aef52cda5a8a636c51b590d3f344cf6558cf37a2d"
+   "file": "packages/com.jxyytf.volumebar-1.0-zh1.json",
+   "sha256": "a03e7218bcb6e71439feeaa444965bfd0509654f220d800acbf0964c35e05e77"
   },
   {
    "id": "com.yv5b0.bonneannee",
@@ -4735,113 +4735,113 @@
   },
   {
    "id": "com.jxyytf.axon27",
-   "name": "轴突27",
-   "version": "1.0",
+   "name": "通知分组 Axon27",
+   "version": "1.0-zh1",
    "author": "jxyytf",
    "description": "作者：jxyytf — 您的通知应用程序在时钟下连续排列。点击其中一个即可仅查看其发送的内容，再次点击即可查看所有内容。灵感来自 Nepeta 的 Axon。",
    "section": "锁屏",
-   "file": "packages/com.jxyytf.axon27-1.0.json",
-   "sha256": "d86532df35ed645e0b573c25f18aa1d81221b328414519b412184d779b97f905"
+   "file": "packages/com.jxyytf.axon27-1.0-zh1.json",
+   "sha256": "e4c80c8ba2a13c7020657be9bde67e92333ed60352764e20274b0b170f9e9c18"
   },
   {
    "id": "com.jxyytf.barmoji",
-   "name": "巴莫吉重生",
-   "version": "1.0",
+   "name": "键盘表情条 Barmoji",
+   "version": "1.0-zh1",
    "author": "jxyytf",
    "description": "作者：jxyytf — 键盘下方的空白处有一排表情符号。点击其中之一即可输入。需要最近的 jinsb，并启用“保持没有 jinsb”。",
    "section": "键盘",
-   "file": "packages/com.jxyytf.barmoji-1.0.json",
-   "sha256": "52c5e9fd2c3d03d63f3f714b6dee6fe169ee1f060568bb32c5c51841a68dde96"
+   "file": "packages/com.jxyytf.barmoji-1.0-zh1.json",
+   "sha256": "372c177dcb4b9964047e804d8499e5f268de4b2f55bb08f0ba6cb40a6d982a02"
   },
   {
    "id": "com.jxyytf.carriername",
    "name": "运营商名称",
-   "version": "1.0",
+   "version": "1.0-zh1",
    "author": "jxyytf",
    "description": "作者：jxyytf — 在 iOS 显示运营商名称的位置（锁定屏幕和控制中心）写入自己的文字。",
    "section": "状态栏",
-   "file": "packages/com.jxyytf.carriername-1.0.json",
-   "sha256": "c5ac801b182b6790ae1d725e2c14fd846baabf7678b5473311ddeacd1c21ab31"
+   "file": "packages/com.jxyytf.carriername-1.0-zh1.json",
+   "sha256": "926ef2a724fad1521e7de0ddf22ed33a9e8264f59a10b8d5f9935ab769d4995b"
   },
   {
    "id": "com.jxyytf.edgeglow",
    "name": "边缘流光",
-   "version": "1.1",
+   "version": "1.1-zh1",
    "author": "jxyytf",
    "description": "作者：jxyytf — 屏幕边缘会亮起光效，用于通知、充电、低电量和有新歌曲的情况。",
    "section": "系统",
-   "file": "packages/com.jxyytf.edgeglow-1.1.json",
-   "sha256": "6af32a761c5125d983a4c88c9ec0ebc52c7d58e21d329306a5e7dd723c0152f2"
+   "file": "packages/com.jxyytf.edgeglow-1.1-zh1.json",
+   "sha256": "5d037ce7aa979478a75079fb7d202761b356faf728983635096616d6d513bab5"
   },
   {
    "id": "com.jxyytf.iconchanger",
    "name": "更换应用图标",
-   "version": "1.0",
+   "version": "1.0-zh1",
    "author": "jxyytf",
    "description": "作者：jxyytf — 任何照片作为应用程序图标：按住一个应用程序，点击“更改图标”并选择一个。没有捆绑包标识符，只需轻轻一按即可获取原始包。",
    "section": "主屏幕",
-   "file": "packages/com.jxyytf.iconchanger-1.0.json",
-   "sha256": "31377fc6773e714adcbeaac4af8e47767ea98bd926e54847c8954717e44b4317"
+   "file": "packages/com.jxyytf.iconchanger-1.0-zh1.json",
+   "sha256": "b5fc2116e2b0dba523227f223debd0661cf7bc9d3b2102d3044dd1d06712f85b"
   },
   {
    "id": "com.jxyytf.lagoon",
-   "name": "Lagoon",
-   "version": "1.1",
+   "name": "灵动岛通知 Lagoon",
+   "version": "1.1-zh1",
    "author": "jxyytf",
    "description": "作者：jxyytf — 通知从动态岛中生长出来，在液体玻璃中，带有应用程序的颜色。点击其中一个即可阅读全部内容。",
    "section": "系统",
-   "file": "packages/com.jxyytf.lagoon-1.1.json",
-   "sha256": "862a24c86dfe5dd2f855136d9cbaff28c99e42a7ce005f474d7f96c624d9631b"
+   "file": "packages/com.jxyytf.lagoon-1.1-zh1.json",
+   "sha256": "38c692e0ecbdc41d56a437c4d6b709004354c41f8f19b1182869feff02b1b243"
   },
   {
    "id": "com.jxyytf.lastlook",
    "name": "LastLook 重生",
-   "version": "1.0",
+   "version": "1.0-zh1",
    "author": "jxyytf",
    "description": "作者：jxyytf — 锁定您的 iPhone，屏幕会变黑，只显示您错过的时间和应用程序。持续几秒钟，或一直。",
    "section": "锁屏",
-   "file": "packages/com.jxyytf.lastlook-1.0.json",
-   "sha256": "454d0024cbda74c867271c68f214d8feea969a1ff781350d1680b2723d089869"
+   "file": "packages/com.jxyytf.lastlook-1.0-zh1.json",
+   "sha256": "76d2235901026781380f9e3324bbe5ed5015785f9a8ee367c7f9208598538d09"
   },
   {
    "id": "com.jxyytf.locationtoggle",
    "name": "定位开关",
-   "version": "1.0",
+   "version": "1.0-zh1",
    "author": "jxyytf",
    "description": "作者：jxyytf — 一键从控制中心打开和关闭定位服务。",
    "section": "控制中心",
-   "file": "packages/com.jxyytf.locationtoggle-1.0.json",
-   "sha256": "f90dfa87e527cd2ea5a19c049f0b67dd782c2888e0adf1b13c661094829f7b8a"
+   "file": "packages/com.jxyytf.locationtoggle-1.0-zh1.json",
+   "sha256": "75cb3e9443f343280c06e9691b3588205470c3d83f875360eebc4561306f1041"
   },
   {
    "id": "com.jxyytf.shortlook",
    "name": "锁屏短视",
-   "version": "1.2-zh1",
+   "version": "1.2-zh2",
    "author": "jxyytf",
    "description": "作者：jxyytf — 通知让锁屏像 Apple Watch 一样亮起：大图标或发件人头像、名称，以及应用颜色的光晕。",
    "section": "锁屏",
-   "file": "packages/com.jxyytf.shortlook-1.2-zh1.json",
-   "sha256": "f9fb13066c1e2c64bbce942ca97cc011d8cc65ade31a4e80becd9e73f7ab1e03"
+   "file": "packages/com.jxyytf.shortlook-1.2-zh2.json",
+   "sha256": "b702a408078fd422143adaa1b85fb0a6d047be56bdfa4f93dbc7af558bb60c53"
   },
   {
    "id": "com.jxyytf.slidetounlock",
    "name": "滑动解锁",
-   "version": "1.1",
+   "version": "1.1-zh1",
    "author": "jxyytf",
    "description": "作者：jxyytf — 经典滑动条回到锁屏：玻璃、原版样式或仅文字，可自定义文字和颜色。",
    "section": "锁屏",
-   "file": "packages/com.jxyytf.slidetounlock-1.1.json",
-   "sha256": "41dbb63aa3087a2c71a8b38e8b559aef8cc3a284286a5ef2b1e0d308a3beb694"
+   "file": "packages/com.jxyytf.slidetounlock-1.1-zh1.json",
+   "sha256": "38ed7bd9e7a8db324d0e29d9b98d39cdcc8cad0fadb78a90e05e35664d321b46"
   },
   {
    "id": "com.jxyytf.zeppelin",
    "name": "Zeppelin 重生",
-   "version": "1.2-zh1",
+   "version": "1.2-zh2",
    "author": "jxyytf",
    "description": "作者：jxyytf — 时钟旁的自定义文字或表情、渐变状态栏，以及爱心、星星或圆点样式的信号条。",
    "section": "状态栏",
-   "file": "packages/com.jxyytf.zeppelin-1.2-zh1.json",
-   "sha256": "c4be0e19702e828f6580ab3c385dc2e4039dbefc77e174307c3a9c3bb9d56872"
+   "file": "packages/com.jxyytf.zeppelin-1.2-zh2.json",
+   "sha256": "8c4f24f3d89be812ae0cee8073b461c3735f16f0ef300bb8e671ad155dd2a7a7"
   },
   {
    "id": "com.leguan.jinsb.edgemusic",
