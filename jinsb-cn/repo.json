@@ -1715,7 +1715,7 @@
    "description": "作者：Jond_ie — 从屏幕边缘的把手打开应用（主屏幕或其他应用内）。拉出，滑到应用后松手。可固定在侧边某个位置弹出。",
    "section": "小组件",
    "file": "packages/com.johndie.edgelauncher-1.1.2.json",
-   "sha256": "b92c2fa9b70a15a89a9d8365083d3ad0499b76ca6fe1039402e18d9d72d07223"
+   "sha256": "66e9dbdbca39a4a1a3865ab26e56717086e77b717bf4ad297f49d64826291812"
   },
   {
    "id": "dev.0ruka.edgy",
