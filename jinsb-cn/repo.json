@@ -4514,12 +4514,12 @@
   {
    "id": "com.bs.keyboard",
    "name": "键盘工具栏",
-   "version": "2.1.1-zh1",
+   "version": "2.1.2-zh1",
    "author": "BS",
-   "description": "作者：BS — 所有应用键盘上方的操作栏：复制、剪切、粘贴、全选、撤销、重做、移动光标和删除。需要开启「Stay without jinsb」。\n\n2.1.1-zh1（中文源）：工具栏新增剪贴板按钮，点按调出剪贴板历史（0xClip）面板。",
+   "description": "作者：BS — 所有应用键盘上方的操作栏：复制、剪切、粘贴、全选、撤销、重做、移动光标和删除。需要开启「Stay without jinsb」。\n\n2.1.1-zh1（中文源）：工具栏新增剪贴板按钮，点按调出剪贴板历史（0xClip）面板。\n2.1.2-zh1（中文源）：每个按钮可单独开关显示，位置序号滑杆调整顺序（数值即顺序）。",
    "section": "界面",
-   "file": "packages/com.bs.keyboard-2.1.1-zh1.json",
-   "sha256": "10c6f17d732e2a8c2f395ec6da4882102212d2a6df3fd4edbc6f37b240e61583"
+   "file": "packages/com.bs.keyboard-2.1.2-zh1.json",
+   "sha256": "9dbbeb3ac4b497a7f1c160120084b3365107876f6caa9d3df9aca6ea11e9c743"
   },
   {
    "id": "com.cla33ic.camerabutton",
