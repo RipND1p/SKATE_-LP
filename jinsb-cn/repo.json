@@ -1710,12 +1710,12 @@
   {
    "id": "com.johndie.edgelauncher",
    "name": "Edge Launcher",
-   "version": "1.1.5",
+   "version": "1.1.6",
    "author": "Jond_ie",
-   "description": "作者：Jond_ie — 从屏幕边缘打开应用（主屏幕或其他应用内）。像 InstaLauncher 一样，侧边固定一整段任意位置横拉即可弹出，不用摸把手；按钮默认隐藏，滑到应用后松手。",
+   "description": "作者：Jond_ie — 从屏幕边缘打开应用（主屏幕或其他应用内）。像 InstaLauncher 一样，侧边固定一整段任意位置横拉即可弹出，不用摸把手；按钮默认隐藏，松手即隐藏，滑到应用上松手打开。",
    "section": "小组件",
-   "file": "packages/com.johndie.edgelauncher-1.1.5.json",
-   "sha256": "6cd9d0f3ee47e76202df7e591fcb6312a17ba34d43a0499b98622c6dff0f8fd1"
+   "file": "packages/com.johndie.edgelauncher-1.1.6.json",
+   "sha256": "9f404a47b62ebe4bab2fa1f20e5d66961c48a50c6c6dcc4ccd3d3bda99654b42"
   },
   {
    "id": "dev.0ruka.edgy",
