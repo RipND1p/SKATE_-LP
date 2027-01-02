@@ -1710,12 +1710,12 @@
   {
    "id": "com.johndie.edgelauncher",
    "name": "InstaLauncher jinsb",
-   "version": "1.2.8",
+   "version": "1.2.9",
    "author": "Jond_ie",
-   "description": "作者：Jond_ie — 从屏幕边缘打开应用。按 InstaLauncher 2 复刻并精简：经典（字母分组）/停靠（A–Z 前 20 个一面板）/抽屉（全部应用网格）三种启动器，侧边条尺寸 XS–XL 控制高度（40–100点），宽度 4–20 点、颜色可单独设置含透明（透明即隐藏，默认8点青色），触发区至少32点宽、横拉12点即弹出，无图标、启动器小/全屏、主题/背景透明度/边框/文本与选择颜色、角标。按拼音/英文首字母 A–Z 分组排序（中文名取拼音首字母），Face ID 隐藏的应用不显示。固定段任意位置横拉弹出，松手即隐藏，滑到应用上松手打开。默认值按用户 InstaLauncher 设置：右侧、位置77%、段高15%、青字全透明。",
+   "description": "作者：Jond_ie — 从屏幕边缘打开应用。按 InstaLauncher 2 复刻并精简：经典（字母分组）/停靠（A–Z 一面板）/抽屉（全部应用网格）三种启动器，侧边条尺寸 XS–XL 控制高度（40–100点），宽度 4–20 点、颜色可单独设置含透明（透明即隐藏，默认8点青色），触发区至少32点宽、横拉12点即弹出，无图标、启动器小/全屏、展开大小（图标36–72点，默认60）/每行列数（2–6，默认4）/最多行数（2–10，默认6，超出不显示）可调、主题/背景透明度/边框/文本与选择颜色、角标。按拼音/英文首字母 A–Z 分组排序（中文名取拼音首字母），Face ID 隐藏的应用不显示。固定段任意位置横拉弹出，松手即隐藏，滑到应用上松手打开。默认值按用户 InstaLauncher 设置：右侧、位置77%、段高15%、青字全透明。",
    "section": "小组件",
-   "file": "packages/com.johndie.edgelauncher-1.2.8.json",
-   "sha256": "ab232961ba371dd6445118dbe0ae30ab38b70361c8494b242584eefac8cd6a2c"
+   "file": "packages/com.johndie.edgelauncher-1.2.9.json",
+   "sha256": "597b8df50892e107bd3ebf175ca898ced0b98009a9e7a0642f66c677a3aaffdc"
   },
   {
    "id": "dev.0ruka.edgy",
@@ -4972,12 +4972,12 @@
   {
    "id": "com.mingzi.jinsb.xxt-longpress",
    "name": "XXTouch 长按触发",
-   "version": "1.0.1",
+   "version": "1.0",
    "author": "mingzi88066",
    "description": "作者：mingzi88066 — 长按电源键/操作按钮时通过 XXTouch 本地接口停止并启动指定 Lua 脚本，无需弹选择菜单。移植自 XXTouchLongPressTrigger。需要安装 mingzi88066/jinsb 改造版 IPA（含 httpPost / fileList / readFile）。",
    "section": "系统",
-   "file": "packages/com.mingzi.jinsb.xxt-longpress-1.0.1.json",
-   "sha256": "eee7d44e27621e2a16e1897792e9294ac8d21b0b7464269b2d901188da37a9e4"
+   "file": "packages/com.mingzi.jinsb.xxt-longpress-1.0.json",
+   "sha256": "b3938f66ff093182c8f7b31671feb2a9e2dc326b812fa410573597681223865e"
   },
   {
    "id": "com.tweakhay.chatheads",
