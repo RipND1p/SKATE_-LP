@@ -1,0 +1,25 @@
+{
+ "id": "io.github.elixss.smoothenabler",
+ "name": "平滑启动器",
+ "version": "1.0",
+ "author": "elixss",
+ "description": "作者：elixss — 每当有物体移动时，应用程序都会要求 120 Hz，而不是 80 或 60。静止屏幕仍会降至 10 Hz 或更低。适用于您在注入后打开的应用程序：在应用程序切换器中关闭应用程序并再次打开它。新功能：尚未在手机上作为 jinsb 调整进行测试。",
+ "section": "系统",
+ "prefs": [
+  {
+   "key": "without",
+   "title": "这些 App 中没有",
+   "kind": "text",
+   "default": ""
+  },
+  {
+   "kind": "note",
+   "title": "组标识符，以逗号分隔，例如：com.apple.mobilesafari。iOS 决定实际比率。它无法修复因应用加载过晚导致的帧，且可能消耗更多电量。主屏幕本身不会改变。"
+  },
+  {
+   "kind": "note",
+   "title": "专为配备 ProMotion 和 iOS 27.2.1 的 iPhone 打造。请勿同时使用 SmoothEnabler 应用或 Samae 的 120 Hz。"
+  }
+ ],
+ "script": "// SmoothEnabler - apps ask for 120 Hz in every animation. QuartzCore has an option for it, CA_FORCE_120HZ, and every process\n// reads it from its environment when it starts. SpringBoard keeps the environment of an app it is about to start with the\n// app's \"process settings\" (setting 2, which Xcode uses too) and hands it on. So the option is put there just before. Apps that\n// run already keep what they have. No file is changed. After the app SmoothEnabler, https://github.com/elixss/SmoothEnabler\nconst ENVIRONMENT = 2, OPTION = \"CA_FORCE_120HZ\";\nconst without = () => String(pref(\"without\") || \"\").split(/[\\s,;]+/).filter(s => s);\nconst seen = new Set(); let failed = 0;\nhook(\"SBApplicationSceneHandle\", \"_createProcessExecutionContextFromContext:entity:\", (self, orig, context, entity) => {\n  try {\n    const id = entity ? String(self.call(\"application\").call(\"bundleIdentifier\")) : \"\";\n    if (id && !without().includes(id)) {\n      const old = entity.call(\"objectForProcessSetting:\", ENVIRONMENT);\n      // (an environment is a list of texts; anything else means that this iOS keeps something different here)\n      if (old && (typeof old !== \"object\" || old.__h || Object.values(old).some(v => typeof v !== \"string\"))) throw Error(\"setting \" + ENVIRONMENT + \" is not an environment\");\n      entity.call(\"setObject:forProcessSetting:\", { ...old, [OPTION]: \"1\" }, ENVIRONMENT);\n      if (!seen.has(id)) { seen.add(id); if (seen.size <= 40) log(\"120 Hz for \" + id); }\n    }\n  } catch (e) { if (failed++ < 3) log(\"not for this app: \" + e); }\n  orig();\n});\n"
+}
