@@ -4972,12 +4972,12 @@
   {
    "id": "com.mingzi.jinsb.xxt-longpress",
    "name": "XXTouch 长按触发",
-   "version": "1.0",
+   "version": "1.0.1",
    "author": "mingzi88066",
    "description": "作者：mingzi88066 — 长按电源键/操作按钮时通过 XXTouch 本地接口停止并启动指定 Lua 脚本，无需弹选择菜单。移植自 XXTouchLongPressTrigger。需要安装 mingzi88066/jinsb 改造版 IPA（含 httpPost / fileList / readFile）。",
    "section": "系统",
-   "file": "packages/com.mingzi.jinsb.xxt-longpress-1.0.json",
-   "sha256": "b3938f66ff093182c8f7b31671feb2a9e2dc326b812fa410573597681223865e"
+   "file": "packages/com.mingzi.jinsb.xxt-longpress-1.0.1.json",
+   "sha256": "eee7d44e27621e2a16e1897792e9294ac8d21b0b7464269b2d901188da37a9e4"
   },
   {
    "id": "com.tweakhay.chatheads",
